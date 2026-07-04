@@ -1,0 +1,7 @@
+config.json
+usage.db
+profiles/
+*.ovpn
+__pycache__/
+*.pyc
+.DS_Store
