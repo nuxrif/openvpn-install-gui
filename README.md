@@ -153,9 +153,13 @@ sudo systemctl reload nginx
 - `config.json` stores a sha256 hash of the password (never plaintext) with `600` permissions.
 - The panel runs as root because it manages OpenVPN certificates and system services — keep your admin password strong.
 
-## 🙏 Credits
+## ⚙️ Under the hood
 
-- OpenVPN installation powered by [angristan/openvpn-install](https://github.com/angristan/openvpn-install)
+The GUI panel, installer, usage accounting, suspend system and monitoring are
+all built in this project. For the low-level OpenVPN setup (certificates,
+encryption, firewall rules) it uses the widely trusted
+[openvpn-install](https://github.com/angristan/openvpn-install) script,
+so your VPN core follows proven, community-audited defaults.
 
 ## 📄 License
 
