@@ -164,3 +164,7 @@ so your VPN core follows proven, community-audited defaults.
 ## 📄 License
 
 [MIT](LICENSE) © 2026 Sharif Ahammed
+
+---
+
+Built by **[Sharif Ahammed](https://sharif.bd/)** (nuxrif), software engineer from Dhaka, Bangladesh. Project page: [sharif.bd/projects/openvpn-install-gui](https://sharif.bd/projects/openvpn-install-gui/)
